@@ -8,6 +8,8 @@
 
 [**Dùng thử trên Android**](https://ai.nhibk.app/?lang=vi) · [8 video ngắn](media/README.md) · [Thử dự án miễn phí](examples/README.md)
 
+**Tide 52 · Bạn có thể thắng trong 5 nước không?** [Xem AI chơi](demos/tide/README.vi.md) · [Tải trò chơi · 10 KB](demos/tide/Tide52.html)
+
 Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công việc giống như một AI Agent trên máy tính.
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
@@ -16,7 +18,7 @@ Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chi
 
 Mình quay trực tiếp trên Realme 1 rồi rút gọn thời gian chờ. Mỗi ví dụ đều có câu lệnh và kết quả để bạn thử lại.
 
-| [![AI có chơi thắng game tự tạo không?](demos/tide/cover.jpg)](demos/tide/Tide52.mp4) | [![Tạo ứng dụng ngay trên Android](demos/bento/cover.jpg)](demos/bento/Bento53.mp4) |
+| [![AI có chơi thắng game tự tạo không?](demos/tide/Tide52-Realme.gif)](demos/tide/README.vi.md) | [![Tạo ứng dụng ngay trên Android](demos/bento/cover.jpg)](demos/bento/Bento53.mp4) |
 |---|---|
 | **[▶ 01:16 · AI có chơi thắng game tự tạo không?](demos/tide/Tide52.mp4)** | **[▶ 01:16 · Tạo ứng dụng ngay trên Android](demos/bento/Bento53.mp4)** |
 | Mình chỉ đưa luật chơi. AI tự tạo trò chơi và điều khiển tàu ngầm trong trình duyệt của My Studio. | AI tạo APK đếm đơn ăn trưa trên điện thoại. Mình kiểm tra gói trên PC, sau đó cài và thử trên máy thật. |

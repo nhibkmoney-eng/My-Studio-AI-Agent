@@ -8,6 +8,8 @@
 
 [**Try My Studio on Android**](https://ai.nhibk.app) · [8 quick demos](media/README.md) · [Try a free project](examples/README.md)
 
+**Tide 52 · Can you solve it in five moves?** [See the agent play](demos/tide/README.md) · [Download the game · 10 KB](demos/tide/Tide52.html)
+
 I’ve built an AI Agent for Android that can perform many of the same tasks as an AI Agent running on a PC.
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
@@ -16,7 +18,7 @@ You no longer have to spend hours sitting in front of your computer. With just t
 
 These are recordings from my Realme 1, edited for time. The prompts and results are here so you can try the same tasks.
 
-| [![Can it beat its own game?](demos/tide/cover.jpg)](demos/tide/Tide52.mp4) | [![Can a phone build an Android app?](demos/bento/cover.jpg)](demos/bento/Bento53.mp4) |
+| [![Can it beat its own game?](demos/tide/Tide52-Realme.gif)](demos/tide/README.md) | [![Can a phone build an Android app?](demos/bento/cover.jpg)](demos/bento/Bento53.mp4) |
 |---|---|
 | **[▶ 01:16 · Can it beat its own game?](demos/tide/Tide52.mp4)** | **[▶ 01:16 · Can a phone build an Android app?](demos/bento/Bento53.mp4)** |
 | I gave the agent the rules, not the route. Watch it build a puzzle and play it in My Studio’s browser. | The agent built a lunch counter APK on Android. I checked the package on a PC, then installed and tested it on the phone. |

@@ -4,7 +4,13 @@
 
 Mình nhờ [My Studio](https://ai.nhibk.app) làm trò chơi tàu ngầm 2D. Sau đó mình giao luôn tay lái cho AI. Mục tiêu là nhặt ngọc, tránh dung nham và cập bến trong đúng năm bước. Mình không chỉ đường.
 
-[![Tide 52 — năm bước về bến](cover.jpg)](Tide52.mp4)
+**Con trỏ tím là do AI điều khiển. Trò chơi không có chế độ tự chơi.**
+
+[![Tide 52 — năm bước về bến](Tide52-Realme.gif)](Tide52-Gameplay.mp4)
+
+*Ván đầu ở tốc độ thực. Khung bên phải phóng to chính màn hình điện thoại bên cạnh.*
+
+[Tải về tự chơi · HTML 10 KB](Tide52.html) · [My Studio](../../README.vi.md)
 
 [Từ câu lệnh đến lúc chơi · 1:16](Tide52.mp4) · [Chỉ xem AI chơi · 0:42](Tide52-Gameplay.mp4) · [Ba câu lệnh gốc](Prompts.txt)
 

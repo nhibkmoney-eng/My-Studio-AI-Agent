@@ -4,7 +4,13 @@
 
 I asked [My Studio](https://ai.nhibk.app) to build a pocket-size submarine puzzle. Then I handed it the controls. The agent had to collect a pearl, avoid the lava and dock in just five moves. I never gave it the route.
 
-[![Tide 52 — five moves to get home](cover.jpg)](Tide52.mp4)
+**Watch the purple pointer. It’s the agent, not autoplay.**
+
+[![Tide 52 — five moves to get home](Tide52-Realme.gif)](Tide52-Gameplay.mp4)
+
+*First round at normal speed. The right panel is a close-up of the same phone screen.*
+
+[Play by hand · 10 KB HTML](Tide52.html) · [My Studio](../../README.md)
 
 [Watch the build and playtest · 1:16](Tide52.mp4) · [Gameplay only · 0:42](Tide52-Gameplay.mp4) · [The three prompts](Prompts.txt)
 
