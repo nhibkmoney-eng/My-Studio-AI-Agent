@@ -1,0 +1,86 @@
+1
+00:00:00,450 --> 00:00:03,040
+Two bowls of rice, one tea.
+
+2
+00:00:03,310 --> 00:00:06,820
+Could I build an app for my lunch stall
+just by asking my phone?
+
+3
+00:00:07,150 --> 00:00:10,460
+I gave My Studio the menu and the prices.
+
+4
+00:00:10,820 --> 00:00:14,130
+120 rupees for rice, 30 for tea.
+
+5
+00:00:14,520 --> 00:00:17,310
+I wanted to tap a dish to add it,
+
+6
+00:00:17,370 --> 00:00:20,170
+undo mistakes, and save the order.
+
+7
+00:00:20,510 --> 00:00:25,270
+The agent wrote the Java code and built the
+app right here on the phone.
+
+8
+00:00:25,780 --> 00:00:30,120
+It gave me two files: the source code and
+an Android installer.
+
+9
+00:00:30,450 --> 00:00:34,360
+I checked the signature on my computer. No
+permissions requested.
+
+10
+00:00:34,720 --> 00:00:38,340
+Then I installed it on the same phone.
+Let’s open it.
+
+11
+00:00:38,920 --> 00:00:41,430
+There’s the menu. Let’s try that order.
+
+12
+00:00:41,850 --> 00:00:44,700
+One bowl of rice. And another.
+
+13
+00:00:45,450 --> 00:00:48,810
+Add a tea. 270 rupees.
+
+14
+00:00:49,640 --> 00:00:52,710
+What if I tap twice? Now it’s 300.
+
+15
+00:00:53,200 --> 00:00:57,060
+Undo. Just the extra tea disappears.
+
+16
+00:00:57,710 --> 00:01:01,250
+But if the app closes halfway through
+lunch, do I lose the order?
+
+17
+00:01:01,920 --> 00:01:04,320
+I’ll stop it completely and open it again.
+
+18
+00:01:05,010 --> 00:01:09,340
+Two bowls, one tea. Still 270 rupees.
+
+19
+00:01:09,890 --> 00:01:12,670
+That started as a message in My Studio.
+
+20
+00:01:12,920 --> 00:01:15,300
+What would you build on your phone?
+

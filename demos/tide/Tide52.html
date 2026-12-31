@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#041326"><title>TIDE 52 • Pearl dive</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#020d1e;color:#fff;font-family:system-ui,sans-serif}main{height:100vh;height:100dvh;display:grid;place-items:center;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#game{position:relative;width:min(100%,56.25vh,480px);width:min(100%,56.25dvh,480px);aspect-ratio:9/16;isolation:isolate}svg{display:block;width:100%;height:auto}button{position:absolute;cursor:pointer;border:none;border-radius:16px;background:transparent;touch-action:manipulation;-webkit-tap-highlight-color:transparent;color:transparent;font:inherit;overflow:hidden}button:disabled{cursor:default}button:focus-visible{outline:3px solid white}button:enabled:active{background:#fff3;box-shadow:inset 0 4px 8px #00172e66}output{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+</style></head><body><main><section id="game" aria-label="Tide 52. Collect the pearl and reach the dock in five moves. Avoid lava.">
+<div id="map"></div><output id="state" aria-live="polite"></output>
+<button id="up" aria-label="Move up">Up</button><button id="left" aria-label="Move left">Left</button><button id="down" aria-label="Move down">Down</button><button id="right" aria-label="Move right">Right</button><button id="retry">Retry</button><button id="new">New map</button>
+</section></main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), steps={up:-4,left:-1,down:4,right:1};
+const cells=Array.from({length:12},(_,i)=>i);
+function near(a,b){return b>=0&&b<12&&Math.abs(a%4-b%4)+Math.abs((a>>2)-(b>>2))===1}
+function distance(s,t,hazards){
+ const q=[s],dist=Array(12).fill(-1);dist[s]=0;
+ for(const u of q){if(u===t)return dist[u];for(const d of Object.values(steps)){
+ const v=u+d;if(near(u,v)&&!hazards.includes(v)&&dist[v]<0){dist[v]=dist[u]+1;q.push(v)}
+ }}return Infinity
+}
+const layouts=[];
+for(let a=0;a<11;a++)for(let b=a+1;b<12;b++){
+ const lava=[a,b],safe=cells.filter(i=>!lava.includes(i));
+ for(const pearl of safe){
+ const distances=cells.map(i=>distance(pearl,i,lava));
+ for(const start of safe)for(const dock of safe){
+ if(start!==dock&&start!==pearl&&dock!==pearl&&distances[start]+distances[dock]===5&&distances[start]>=2&&distances[dock]>=2)layouts.push({start,pearl,dock,lava})
+ }}}
+let level=-1,board,pos,held,remaining,end,facing;
+function start(fresh){
+ if(fresh){let k=Math.floor(Math.random()*(layouts.length-(level>=0?1:0)));if(level>=0&&k>=level)k++;level=k;board=layouts[k]}
+ pos=board.start;remaining=5;held=false;end='';facing=pos%4>board.pearl%4?-1:1;render()
+}
+function move(key){
+ const d=steps[key],next=pos+d;
+ if(end||!near(pos,next))return;
+ pos=next;remaining--;if(Math.abs(d)===1)facing=d;
+ if(board.lava.includes(pos))end='Lava hit';
+ else{if(pos===board.pearl)held=true;
+ if(held&&pos===board.dock)end='Docked';
+ else if(!remaining)end='Out of moves'}
+ render()
+}
+const gold='#ffd16d',aqua='#66f4dd',white='#edfaff',dim='#a2c5d5',navy='#041326';
+function box(x,y,w,h,r,c,stroke=c){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'" stroke="'+stroke+'"/>'}
+function text(x,y,t,n,c=white,anchor='middle',weight=700){return '<text x="'+x+'" y="'+y+'" font-size="'+n+'" fill="'+c+'" text-anchor="'+anchor+'" font-weight="'+weight+'">'+t+'</text>'}
+function circle(x,y,r,c){return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>'}
+function at(x,y,body,scale=1){return '<g transform="translate('+x+' '+y+') scale('+scale+')">'+body+'</g>'}
+const defs=`<defs>
+<linearGradient id="water" x2="0%" y2="100%"><stop stop-color="#14788a"/><stop offset=".28" stop-color="#073954"/><stop offset=".66" stop-color="#051b35"/><stop offset="1" stop-color="#041326"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#32ffe1" stop-opacity=".56"/><stop offset="1" stop-color="#12bcb9" stop-opacity="0"/></radialGradient>
+<radialGradient id="hot"><stop stop-color="#ff5118" stop-opacity=".85"/><stop offset="1" stop-color="#ff4019" stop-opacity="0"/></radialGradient>
+<radialGradient id="gem" cx=".34" cy=".26" r=".8"><stop stop-color="white"/><stop offset=".45" stop-color="#fff3d9"/><stop offset=".83" stop-color="#b1c4ff"/><stop offset="1" stop-color="#9471cd"/></radialGradient>
+<linearGradient id="hull" x2="0%" y2="100%"><stop stop-color="#fff8ad"/><stop offset=".48" stop-color="#ffcb4c"/><stop offset="1" stop-color="#d57c1c"/></linearGradient></defs>`;
+const sub=`<path d="M-7 -10v-10h8" stroke="#fbc64e" stroke-width="4" fill="none"/><rect x="-13" y="-15" width="16" height="8" rx="3" fill="#e8a138"/><path d="M-17 -4L-28 -10V10L-17 4Z" fill="#ffad36"/><rect x="-21" y="-12" width="45" height="25" rx="13" fill="url(#hull)" stroke="#ffe898"/><circle cx="11" cy="0" r="9" fill="#13475a" stroke="#fff4b8" stroke-width="2"/><circle cx="11" cy="0" r="6" fill="#159caf"/><circle cx="9" cy="-2" r="2.6" fill="#c9ffff"/><path d="M-13 0h8" stroke="#9f651f" stroke-width="3" stroke-linecap="round"/><circle cx="-31" cy="-12" r="2" fill="#a4e7ef"/>`;
+const pearl=circle(0,0,36,'url(#glow)')+`<path d="M-24 6Q0 13 24 6Q17 23 0 22Q-18 22 -24 6Z" fill="#389a98" stroke="#7ff5d9" stroke-width="2"/><path d="M-15 12L-5 20 M0 12V21 M15 12L6 20" stroke="#075969" stroke-width="2"/>`+circle(0,-4,14,'url(#gem)')+circle(-5,-9,3,'white')+`<path d="M17 -24v12m-6 -6h12" stroke="white" stroke-width="2"/>`;
+const dock=circle(0,0,34,'url(#glow)')+`<path d="M-22 17V-5A22 22 0 0 1 22 -5V17M-28 19H28" stroke="#65f3d6" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M0 -12V7M-8 -1L0 7L8 -1" stroke="#caffef" stroke-width="4" fill="none"/><path d="M-22 12V4M22 12V4" stroke="#19837d" stroke-width="5"/>`;
+const lava=circle(0,0,37,'url(#hot)')+`<path d="M-29 20L-16 1L-6 5L1 -4L13 2L28 20Z" fill="#5d2432" stroke="#ff6842" stroke-width="2"/><path d="M-21 13L-14 3L-4 7L0 1L14 5L22 14M-4 7L-7 15L-1 21" fill="none" stroke="#ffb034" stroke-width="4"/><path d="M0 4Q-18 1 -7 -16L-5 -9Q4 -16 1 -27Q24 -3 0 4" fill="#ff632e"/><path d="M0 3Q-6 0 3 -11Q10 0 0 3" fill="#fff08a"/>`;
+function render(){
+ const msg=end==='Docked'?'Pearl delivered!':end?end+' • Retry':held?'Pearl secured. Reach the dock.':pos===board.dock?'Find the pearl first.':'Collect the pearl, then dock.';
+ const state=$('state');state.textContent=msg+' '+remaining+' moves left. Row '+(1+(pos>>2))+', column '+(1+pos%4)+'. Avoid lava.';
+ Object.assign(state.dataset,{moves:remaining,pearl:held,position:pos,status:end||'playing',level});
+ let s='<svg xmlns="http://www.w3.org/2000/svg" width="360" height="640" viewBox="0 0 360 640" font-family="DejaVu Sans, sans-serif">'+defs+box(0,0,360,640,0,'url(#water)');
+ s+=`<path d="M54 0H94L0 218V91ZM116 0H133L4 295ZM234 0H301L121 314ZM320 0H342L219 195Z" fill="#8dfcec" opacity=".08"/><path d="M0 4Q55 14 112 4T225 4T360 3" fill="none" stroke="#88efe0" stroke-width="3" opacity=".6"/>`;
+ for(let i=1;i<105;i++)s+=circle(i*109%360,i*67%429,i%4===0?1.25:.65,'#49889b');
+ s+=text(18,44,'TIDE',30,white,'start')+text(99,44,'52',30,gold,'start')+text(342,29,'MOVES LEFT',10,white,'end');
+ for(let i=0;i<5;i++)s+=box(244+i*20,38,16,6,3,i<remaining?gold:'#194058');
+ s+=text(18,75,msg,15,end&&end!=='Docked'?'#ffb28a':held?aqua:white,'start')+text(342,75,remaining+' / 5',15,gold,'end');
+ s+=box(12,92,336,254,20,'#03172c','#438294');
+ s+='<g role="grid" aria-label="Ocean, 4 columns by 3 rows">';
+ for(let i of cells){
+ const x=57+i%4*82,y=136+(i>>2)*82,here=i===pos;
+ const item=board.lava.includes(i)?'lava':i===board.dock?'dock':i===board.pearl&&!held?'pearl':'water';
+ s+='<g role="gridcell" data-cell="'+i+'" data-tile="'+item+'" aria-label="Row '+(1+(i>>2))+', column '+(1+i%4)+': '+(here?'sub on ':'')+item+'">';
+ s+=box(x-39,y-39,78,78,12,here?'#165056':['#0c3c51','#0b334a','#092740'][i>>2],here?gold:'#1d5163');
+ for(let j=1;j<=5;j++)s+=circle(x-30+(i*41+j*27)%60,y-29+(i*23+j*17)%58,j===1?1.6:.7,'#427185');
+ if(item==='lava')s+=at(x,y,lava);
+ if(item==='dock')s+=at(x,y,dock,here?1.2:1);
+ if(item==='pearl')s+=at(x,y,pearl);
+ if(here){s+='<g transform="translate('+x+' '+y+') scale('+facing+' 1)">'+sub+'</g>';if(held)s+=circle(x+20,y-21,7,'url(#gem)')}
+ s+='</g>'
+ }
+ s+='</g>';
+ s+=at(34,371,pearl,.5)+text(53,376,held?'Taken':'Pearl',13,held?aqua:white,'start')+at(147,371,dock,.49)+text(168,376,'Dock',13,white,'start')+at(260,371,lava,.51)+text(281,376,'Lava',13,'#ffaf92','start');
+ s+=`<path d="M0 381L26 404L39 437L65 454L92 530L157 573H220L275 487L314 452L338 401L360 386V640H0Z" fill="#041427"/><path d="M0 432L26 467L30 490L74 546H290L328 491L360 452V640H0" fill="#021020"/>`;
+ const controls=[['up',145,402,70,60,0],['left',66,469,70,60,-90],['down',145,469,70,60,180],['right',224,469,70,60,90],['retry',23,560,150,54],['new',187,560,150,54]];
+ for(const [id,x,y,w,h,angle] of controls){
+ const btn=$(id),dir=id in steps;btn.disabled=dir&&!!(end||!near(pos,pos+steps[id]));
+ Object.assign(btn.style,{left:x/3.6+'%',top:y/6.4+'%',width:w/3.6+'%',height:h/6.4+'%'});
+ s+='<g opacity="'+(btn.disabled?.37:1)+'">'+box(x,y,w,h,15,dir?'#115368':id==='new'?gold:'#0c263e',dir?'#3a9ea4':id==='new'?gold:'#326073');
+ if(dir)s+='<path transform="translate('+(x+w/2)+' '+(y+h/2)+') rotate('+angle+')" d="M0 13V-13M-12 -1L0 -13L12 -1" stroke="'+aqua+'" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>';
+ else s+=text(x+w/2,y+33,id==='retry'?'Retry':'New map',16,id==='new'?navy:white);
+ s+='</g>'
+ }
+ $('map').innerHTML=s+'</svg>'
+}
+for(const key of Object.keys(steps))$(key).onclick=()=>move(key);
+$('retry').onclick=()=>start(false);$('new').onclick=()=>start(true);start(true);
+</script></body></html>

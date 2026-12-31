@@ -1,0 +1,93 @@
+[English](README.md) · **Tiếng Việt** · [हिन्दी](README.hi.md)
+
+[![My Studio · Android](media/banner.png)](https://ai.nhibk.app)
+
+# My Studio — AI Agent trong lòng bàn tay bạn
+
+**Chạy Python trực tiếp trên Android. Dựng video chuyên nghiệp. Tạo giọng đọc và lồng tiếng với các lựa chọn miễn phí hoặc trả phí.**
+
+[**Dùng thử trên Android**](https://ai.nhibk.app/?lang=vi) · [8 video ngắn](media/README.md) · [Thử dự án miễn phí](examples/README.md)
+
+Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công việc giống như một AI Agent trên máy tính.
+
+Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
+
+## Bốn việc thật trên một chiếc điện thoại Android
+
+Mình quay trực tiếp trên Realme 1 rồi rút gọn thời gian chờ. Mỗi ví dụ đều có câu lệnh và kết quả để bạn thử lại.
+
+| [![AI có chơi thắng game tự tạo không?](demos/tide/cover.jpg)](demos/tide/Tide52.mp4) | [![Tạo ứng dụng ngay trên Android](demos/bento/cover.jpg)](demos/bento/Bento53.mp4) |
+|---|---|
+| **[▶ 01:16 · AI có chơi thắng game tự tạo không?](demos/tide/Tide52.mp4)** | **[▶ 01:16 · Tạo ứng dụng ngay trên Android](demos/bento/Bento53.mp4)** |
+| Mình chỉ đưa luật chơi. AI tự tạo trò chơi và điều khiển tàu ngầm trong trình duyệt của My Studio. | AI tạo APK đếm đơn ăn trưa trên điện thoại. Mình kiểm tra gói trên PC, sau đó cài và thử trên máy thật. |
+| [Chơi Tide 52](demos/tide/Tide52.html) · [Xem 5 nước đi](demos/tide/Tide52-Gameplay.mp4) · [Chi tiết](demos/tide/README.vi.md) | [Xem thử ứng dụng liên tục](demos/bento/Bento53-Test.mp4) · [Chi tiết](demos/bento/README.vi.md) |
+
+| [![Một chuyến tàu, hai ngôn ngữ](demos/harbor/cover.jpg)](demos/harbor/Harbor54-Story.mp4) | [![Có nên giảm giá 15%?](demos/quote/cover.jpg)](demos/quote/Quote51.mp4) |
+|---|---|
+| **[▶ 01:26 · Một chuyến tàu, hai ngôn ngữ](demos/harbor/Harbor54-Story.mp4)** | **[▶ 01:04 · Có nên giảm giá 15%?](demos/quote/Quote51.mp4)** |
+| Mình mô tả ba cảnh. AI dựng phim hoạt hình, tạo lời đọc tiếng Anh rồi lồng tiếng Hindi. | Báo giá ₹60.000, chi phí ₹36.000. Mình có thể giảm bao nhiêu mà vẫn giữ tỷ suất lợi nhuận 30%? |
+| [Bản tiếng Anh](demos/harbor/Harbor54.mp4) · [Bản tiếng Hindi](demos/harbor/Harbor54HI.mp4) · [Chi tiết](demos/harbor/README.vi.md) | [Thử máy tính](demos/quote/Quote51.html) · [Xem câu lệnh](demos/quote/Prompt.txt) |
+
+Để xem có phụ đề Anh, Việt hoặc Hindi, tải kho dưới dạng ZIP, giải nén rồi mở [index.html](index.html). Nếu GitHub không phát video, chọn **Download raw file**.
+
+## AI Agent này làm được những gì?
+
+- 🌐 Điều khiển trình duyệt, tìm kiếm trên Internet và tổng hợp thông tin.
+- 💻 Viết mã, chạy Python trực tiếp trên thiết bị Android và xử lý dữ liệu.
+- 🎮 Tạo game theo ý tưởng của bạn và tự chơi thử qua trình duyệt.
+- 📱 Hỗ trợ lập trình ứng dụng Android và tạo tệp APK khi có bộ công cụ biên dịch tương thích.
+- 🎬 Tự dựng, ghép cảnh và xuất video hoàn chỉnh.
+- 🎨 Tạo video hoạt hình 2D từ kịch bản.
+- 🎙️ Tạo giọng đọc và lồng tiếng video với nhiều nguồn giọng miễn phí hoặc trả phí.
+- 📊 Tạo tài liệu Word, bảng tính Excel, bài thuyết trình PowerPoint và biểu đồ.
+- 📂 Quản lý tệp, thư mục gần giống như trên máy tính.
+- 🖥️ Tạo website và còn nhiều việc khác nữa.
+
+Bạn có thể chọn **ChatGPT, API của OpenAI, Gemini, Claude hoặc DeepSeek**. Công cụ dùng được phụ thuộc vào nguồn AI và cách bạn thiết lập.
+
+## Một video hơn 200 MB thì sao?
+
+Mình có một video dài 10 phút, dung lượng hơn 200 MB. Mình chỉ cần cấp cho AI quyền đọc tệp ngay trên điện thoại rồi nói mình muốn dựng video như thế nào.
+
+AI tự tìm công cụ phù hợp, phân tích cảnh quay, dựng và xuất video. Với cách làm này, mình không cần tải cả video lên máy chủ AI.
+
+Nếu còn thiếu công cụ được hỗ trợ, AI có thể hỏi mình có muốn tải về không. Cài xong, AI có thể tiếp tục phần việc đang làm dở mà không cần mình nhắc lại yêu cầu.
+
+[Xem bài thử riêng với tệp 413 MB](media/local-file/local-file.mp4) · [Xem AI rút video từ 12 xuống 8,8 giây](media/smart-cut/smart-cut.mp4)
+
+> Xử lý tệp trên máy không có nghĩa là mọi thao tác AI đều ngoại tuyến. Chat cần Internet. Tùy nguồn AI và công cụ bạn chọn, câu lệnh, khung hình được chọn, văn bản hoặc âm thanh có thể được gửi đi để xử lý.
+
+## Vì sao mình làm ứng dụng này?
+
+Mình muốn AI có khả năng thực hiện công việc từ đầu đến cuối, biến yêu cầu của bạn thành sản phẩm dùng được.
+
+Mình và AI đã cùng xây dựng phiên bản đầu tiên chỉ trong một tháng. Đến giờ mình vẫn tiếp tục phát triển và cải tiến mỗi ngày.
+
+Mình đặt tên cho ứng dụng là **My Studio — AI Agent trong lòng bàn tay bạn.**
+
+**Nếu có một AI Agent như vậy trên điện thoại, công việc đầu tiên bạn muốn giao cho nó là gì?**
+
+📲 Trải nghiệm tại đây: [**https://ai.nhibk.app**](https://ai.nhibk.app/?lang=vi)
+
+## Xem AI thực hiện công việc
+
+| [![Báo giá](media/quote/cover.jpg)](media/quote/quote.mp4) | [![Poster Python](media/poster/cover.jpg)](media/poster/poster.mp4) | [![Lồng tiếng](media/voiceover/cover.jpg)](media/voiceover/voiceover.mp4) |
+|---|---|---|
+| [Báo giá](media/quote/quote.mp4) | [Poster Python](media/poster/poster.mp4) | [Lồng tiếng](media/voiceover/voiceover.mp4) |
+
+[▶ 8 video ngắn và phụ đề](media/README.md) · EN / VI / HI
+
+## Dự án miễn phí có thể tự chạy
+
+Thử [bài báo giá](examples/README.md): khách đặt 4 video ngắn và 6 ảnh bìa. Khi khách trả thêm 3.000 rupee, số tiền còn lại là bao nhiêu? Thay một con số và tự kiểm tra.
+
+- [100 câu lệnh](prompts/README.md) · [30 quy trình có kết quả đối chiếu](workflows/README.md)
+- [20 dự án Python](python/README.md) · [10 game HTML](games/README.md) · [Mẫu Office và âm thanh](examples/README.md)
+
+Không cần cài My Studio để thử các dự án mẫu tiếng Anh này. Tải kho về dạng ZIP, giải nén và mở [index.html](index.html) trong trình duyệt. Chọn phụ đề Tiếng Việt. Các ví dụ Python cần Python 3.10 trở lên. Đây là bài thực hành độc lập, không phải mã nguồn ứng dụng.
+
+My Studio là ứng dụng Android thương mại có dùng thử. Một số tác vụ cần tài khoản AI hoặc API key, gói dịch vụ, công cụ tải thêm hoặc giọng trả phí. Xem điều kiện trong ứng dụng. [Tải bản chính thức](https://ai.nhibk.app/?lang=vi) · [Lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions).
+
+[Góp ý](CONTRIBUTING.md) · [Báo lỗi riêng tư](SECURITY.md)
+
+Nếu thấy hữu ích, bạn có thể bấm **Star** để tìm lại kho này.

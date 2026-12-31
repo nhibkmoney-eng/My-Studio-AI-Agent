@@ -1,0 +1,9 @@
+HARBOR LINE | Prompts sent to My Studio on Android
+
+01 / Original film
+Make Harbor54.mp4. A cinematic 18 second ad for a coastal night train. Animate 3 shots. Dusk cliffs, a lit train crossing a bridge, lighthouse beam over waves. Elegant travel poster art, parallax, navy and amber. Write a short English story. Create a free local Android voice, dub it in sync and link the MP3. No music. Use Python and FFmpeg. Check and link the 16:9 HD film. No web, installs or paid tools.
+
+02 / Hindi dub
+Dub Harbor54.mp4 in Hindi. Keep every video frame, replace only the audio. Translate all 3 lines naturally. Match shot timing. Free local Android voice only. Save and link Harbor54HI.mp4 and Harbor54HI.mp3. Check both. If no local Hindi, do Vietnamese instead and name both Harbor54VI. No web, installs or paid tools.
+
+The second request was made in the same conversation. Hindi was available on the test phone. The Vietnamese option in the prompt was not needed. Tool availability, voices and the resulting film can differ on another device.

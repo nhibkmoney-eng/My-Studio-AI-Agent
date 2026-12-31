@@ -1,0 +1,105 @@
+1
+00:00:00,100 --> 00:00:01,670
+See this little submarine?
+
+2
+00:00:01,730 --> 00:00:03,560
+I made this cartoon on my phone,
+
+3
+00:00:03,580 --> 00:00:04,830
+but listen.
+
+4
+00:00:05,860 --> 00:00:07,840
+It’s completely silent.
+
+5
+00:00:07,940 --> 00:00:10,410
+Now, a text-only chatbot
+
+6
+00:00:10,420 --> 00:00:12,410
+can tell me how to add a voice.
+
+7
+00:00:12,500 --> 00:00:13,980
+Record the lines,
+
+8
+00:00:14,000 --> 00:00:16,100
+then drag the audio into your video.
+
+9
+00:00:16,230 --> 00:00:18,900
+Well, that still leaves me with the
+editing.
+
+10
+00:00:19,010 --> 00:00:21,280
+So I opened the same clip
+
+11
+00:00:21,290 --> 00:00:23,180
+in My Studio on Android.
+
+12
+00:00:23,270 --> 00:00:24,720
+There’s an AI agent
+
+13
+00:00:24,730 --> 00:00:26,960
+right inside the video editor.
+
+14
+00:00:27,070 --> 00:00:28,470
+I gave it two lines
+
+15
+00:00:28,480 --> 00:00:30,600
+and asked it to use the voice
+
+16
+00:00:30,610 --> 00:00:32,070
+already on my phone.
+
+17
+00:00:32,120 --> 00:00:34,190
+And look, there’s the audio.
+
+18
+00:00:34,280 --> 00:00:36,990
+It added the voice to the video for me.
+
+19
+00:00:37,200 --> 00:00:39,050
+I tapped Export,
+
+20
+00:00:39,170 --> 00:00:40,690
+and here’s what I got.
+
+21
+00:00:41,000 --> 00:00:42,520
+Hello, little submarine.
+
+22
+00:00:42,550 --> 00:00:44,570
+Welcome to the coral reef.
+
+23
+00:00:46,670 --> 00:00:48,440
+That’s the difference for me.
+
+24
+00:00:48,550 --> 00:00:51,880
+With a text reply, I get instructions.
+
+25
+00:00:52,010 --> 00:00:53,350
+With My Studio,
+
+26
+00:00:53,380 --> 00:00:55,980
+I get a video I can actually send to a
+friend.

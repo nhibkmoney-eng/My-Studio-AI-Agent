@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf5e7"><title>Quote 51 | Video pricing</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eade;display:grid;place-items:center;min-height:100vh;min-height:100svh;font-family:system-ui,sans-serif}main{position:relative;width:min(100%,460px);background:#faf5e7;box-shadow:0 12px 50px #003e3515}svg{display:block;width:100%;height:auto}nav{position:absolute;inset:25% 5% auto;height:8.75%;display:flex;gap:3.33%}button{flex:1;border:none;border-radius:14px;background:transparent;cursor:pointer;touch-action:manipulation;min-height:44px}button:focus-visible{outline:3px solid #bb632c;outline-offset:2px}button:active{background:#00392f22}output,h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}@media(min-width:480px){main{border-radius:24px;overflow:hidden}}
+</style></head>
+<body><main><h1>Video quote calculator</h1><div id="view" aria-hidden="true"></div><nav aria-label="Discount"><button aria-label="0% discount"></button><button aria-label="10% discount"></button><button aria-label="15% discount"></button></nav><output aria-live="polite" id="result"></output></main>
+<script>
+const quote=60000,cost=36000,goal=30,minimum=Math.ceil(cost*100/(100-goal));
+const rates=[0,10,15],buttons=document.querySelectorAll('button');
+const ink='#073f3b',teal='#006961',cream='#faf5e7',muted='#426a63',mint='#a6efce';
+const money=n=>'Rs '+n.toLocaleString('en-IN');
+function label(x,y,t,size,color=ink,weight=700,anchor='start'){
+return '<text x="'+x+'" y="'+y+'" fill="'+color+'" font-size="'+size+'" font-weight="'+weight+'" text-anchor="'+anchor+'">'+t+'</text>'}
+function box(x,y,w,h,r,fill){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+fill+'"/>'}
+function show(d){
+ const price=quote*(100-d)/100,profit=price-cost,margin=100*profit/price,met=profit*100>=goal*price;
+ const note=met?'Meets 30% goal':'Below 30% goal',accent=met?mint:'#ffba92';
+ let s='<svg xmlns="http://www.w3.org/2000/svg" width="400" height="640" viewBox="0 0 400 640" font-family="DejaVu Sans, sans-serif">';
+ s+=box(0,0,400,640,0,cream)+box(20,22,38,38,11,teal)+'<path d="M35 32 L48 41 L35 50Z" fill="'+cream+'"/>';
+ s+=label(70,50,'Video quote',26)+label(380,46,'QUOTE 51',12,teal,700,'end');
+ s+=label(21,87,'Original quote',13,muted,400)+label(216,87,'Production cost',13,muted,400)+label(20,113,money(quote),21)+label(215,113,money(cost),21);
+ s+=label(20,148,'DISCOUNT',12,teal);
+ rates.forEach((n,i)=>{
+ const on=n===d,x=20+i*124;
+ buttons[i].setAttribute('aria-pressed',String(on));
+ s+=box(x,160,112,56,14,on?teal:'#dcebe1')+label(x+56,196,n+'%',22,on?cream:ink,700,'middle')
+ });
+ s+=box(20,234,360,261,24,ink)+label(42,269,'FINAL PRICE',13,mint);
+ s+=label(40,321,money(price),45,cream)+box(42,341,316,1,0,'#39716b');
+ s+=label(42,371,'Profit',15,'#c7e5d9',400)+label(228,371,'Profit margin',15,'#c7e5d9',400);
+ s+=label(41,406,money(profit),25,cream)+label(227,406,margin.toFixed(2)+'%',26,accent);
+ s+=box(42,431,316,9,4,'#416f68')+box(42,431,316*margin/50,9,4,accent)+box(230,425,3,21,1,cream);
+ s+=label(42,474,note,16,accent)+label(358,474,'Goal 30%',13,cream,400,'end');
+ s+=box(20,512,360,82,16,'#dcebe1')+label(38,540,'Minimum price for 30% margin',15)+label(37,576,money(minimum),25,teal);
+ s+=label(360,573,met?money(price-minimum)+' above':money(minimum-price)+' short',14,met?teal:'#933409',700,'end');
+ s+=label(200,623,'Margin = profit ÷ final price × 100',14,muted,400,'middle');
+ document.getElementById('view').innerHTML=s+'</svg>';
+ document.getElementById('result').textContent=d+'% discount. Final price '+money(price)+'. Profit '+money(profit)+'. Margin '+margin.toFixed(2)+'%. '+note+'. Minimum price '+money(minimum)+'.';
+}
+buttons.forEach((b,i)=>b.onclick=()=>show(rates[i]));show(0);
+</script></body></html>

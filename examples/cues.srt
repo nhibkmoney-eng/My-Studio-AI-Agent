@@ -1,0 +1,7 @@
+1
+00:00:00,300 --> 00:00:04,000
+The train leaves at eight.
+
+2
+00:00:08,000 --> 00:00:11,700
+Meet me at the blue gate.

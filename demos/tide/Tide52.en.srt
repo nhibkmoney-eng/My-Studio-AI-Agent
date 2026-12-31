@@ -1,0 +1,124 @@
+1
+00:00:00,320 --> 00:00:03,630
+Could the AI on my phone beat a game it just made?
+
+2
+00:00:03,760 --> 00:00:05,000
+Let's find out.
+
+3
+00:00:05,090 --> 00:00:07,980
+I asked My Studio for a tiny submarine, a pearl,
+
+4
+00:00:07,980 --> 00:00:10,020
+and just five moves to get home.
+
+5
+00:00:10,100 --> 00:00:12,960
+Hit the lava, and the dive's over.
+
+6
+00:00:13,130 --> 00:00:15,530
+The agent wrote the game and checked the routes.
+
+7
+00:00:15,620 --> 00:00:17,940
+Here's the actual HTML file.
+
+8
+00:00:18,030 --> 00:00:20,430
+Then I asked it to play.
+
+9
+00:00:20,540 --> 00:00:22,640
+I didn't tell it which way to go.
+
+10
+00:00:22,820 --> 00:00:25,540
+It opened the game in My Studio's browser.
+
+11
+00:00:25,660 --> 00:00:27,960
+Watch the purple pointer. That's the agent.
+
+12
+00:00:28,020 --> 00:00:29,940
+I'm not touching the controls.
+
+13
+00:00:30,100 --> 00:00:31,110
+Up.
+
+14
+00:00:31,190 --> 00:00:33,260
+There's lava right above it.
+
+15
+00:00:33,420 --> 00:00:35,320
+Where would you go next?
+
+16
+00:00:35,490 --> 00:00:37,330
+Right, up to the pearl,
+
+17
+00:00:37,370 --> 00:00:39,520
+then down twice. It made it.
+
+18
+00:00:39,670 --> 00:00:41,860
+But what if it just knew the route?
+
+19
+00:00:41,990 --> 00:00:43,720
+Let's try a new map.
+
+20
+00:00:43,920 --> 00:00:46,570
+This time I asked it to slow down.
+
+21
+00:00:46,730 --> 00:00:49,810
+See the dock? It's right next to the sub.
+
+22
+00:00:49,970 --> 00:00:52,950
+But docking without the pearl won't count.
+
+23
+00:00:53,360 --> 00:00:56,120
+It goes right, straight through the dock.
+
+24
+00:00:56,200 --> 00:00:58,330
+Right again.
+
+25
+00:00:58,910 --> 00:01:01,210
+Up to grab the pearl.
+
+26
+00:01:01,500 --> 00:01:03,340
+Back down.
+
+27
+00:01:04,220 --> 00:01:06,580
+And left. Home.
+
+28
+00:01:06,780 --> 00:01:08,490
+Two different routes.
+
+29
+00:01:08,560 --> 00:01:10,280
+Five moves each.
+
+30
+00:01:10,360 --> 00:01:12,060
+Try the game yourself.
+
+31
+00:01:12,200 --> 00:01:15,000
+What would you ask My Studio to build?
+

@@ -1,0 +1,88 @@
+1
+00:00:00,450 --> 00:00:03,040
+Hai phần cơm, một ly trà.
+
+2
+00:00:03,310 --> 00:00:06,820
+Chỉ cần nói với điện thoại, liệu tôi có thể
+tạo app cho quán cơm không?
+
+3
+00:00:07,150 --> 00:00:10,460
+Tôi gửi thực đơn và giá cho My Studio.
+
+4
+00:00:10,820 --> 00:00:14,130
+Cơm 120 rupee, trà 30 rupee.
+
+5
+00:00:14,520 --> 00:00:17,310
+Tôi muốn chạm vào món để thêm vào đơn,
+
+6
+00:00:17,370 --> 00:00:20,170
+có thể hoàn tác khi bấm nhầm và lưu đơn.
+
+7
+00:00:20,510 --> 00:00:25,270
+AI Agent viết mã Java và tạo ứng dụng ngay
+trên điện thoại.
+
+8
+00:00:25,780 --> 00:00:30,120
+AI trả về hai tệp: mã nguồn và bộ cài
+Android.
+
+9
+00:00:30,450 --> 00:00:34,360
+Tôi kiểm tra chữ ký trên máy tính. App
+không xin quyền nào.
+
+10
+00:00:34,720 --> 00:00:38,340
+Rồi tôi cài app trên chính điện thoại đó.
+Mở thử nhé.
+
+11
+00:00:38,920 --> 00:00:41,430
+Đây là thực đơn. Thử nhập đơn lúc nãy nhé.
+
+12
+00:00:41,850 --> 00:00:44,700
+Một phần cơm. Thêm một phần nữa.
+
+13
+00:00:45,450 --> 00:00:48,810
+Thêm một ly trà. Tổng cộng 270 rupee.
+
+14
+00:00:49,640 --> 00:00:52,710
+Nếu bấm hai lần thì sao? Thành 300 rồi.
+
+15
+00:00:53,200 --> 00:00:57,060
+Bấm hoàn tác. Chỉ ly trà thêm nhầm biến
+mất.
+
+16
+00:00:57,710 --> 00:01:01,250
+Nhưng nếu app đóng giữa giờ bán thì có mất
+đơn không?
+
+17
+00:01:01,920 --> 00:01:04,320
+Tôi sẽ tắt hẳn app rồi mở lại.
+
+18
+00:01:05,010 --> 00:01:09,340
+Hai phần cơm, một ly trà. Vẫn là 270 rupee.
+
+19
+00:01:09,890 --> 00:01:12,670
+Tất cả bắt đầu từ một tin nhắn trong My
+Studio.
+
+20
+00:01:12,920 --> 00:01:15,300
+Bạn muốn tạo gì trên điện thoại?
+

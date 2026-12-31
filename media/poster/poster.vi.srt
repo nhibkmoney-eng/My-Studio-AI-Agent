@@ -1,0 +1,53 @@
+1
+00:00:00,100 --> 00:00:02,720
+Bạn sẽ dậy lúc mấy giờ để ngắm cảnh này?
+
+2
+00:00:03,080 --> 00:00:06,430
+Mình cần áp phích cho buổi đi chụp ảnh ở
+Jaipur.
+
+3
+00:00:06,610 --> 00:00:10,430
+Chat có thể gợi ý vẽ cung điện hồng lúc
+bình minh.
+
+4
+00:00:10,720 --> 00:00:13,300
+Ý tưởng hay đấy. Nhưng ai vẽ đây?
+
+5
+00:00:13,530 --> 00:00:16,280
+Mình mở My Studio trên điện thoại,
+
+6
+00:00:16,500 --> 00:00:19,740
+rồi nhờ AI vẽ bằng cách lập trình.
+
+7
+00:00:20,130 --> 00:00:23,160
+Mình ghi rõ những chữ cần có trên áp
+phích.
+
+8
+00:00:23,430 --> 00:00:26,520
+Jaipur. Đi chụp ảnh. Thứ Bảy lúc sáu giờ.
+
+9
+00:00:26,830 --> 00:00:30,130
+AI dùng Python ngay trên Android.
+
+10
+00:00:30,400 --> 00:00:33,530
+Mình mở ảnh. Bạn nhìn những mái vòm này
+nhé.
+
+11
+00:00:33,820 --> 00:00:37,540
+Có cả chim nữa. Nhưng đây mới là phần mình
+thích nhất.
+
+12
+00:00:37,800 --> 00:00:41,940
+Có sẵn giờ hẹn trên ảnh. Mình không phải
+tự thêm.

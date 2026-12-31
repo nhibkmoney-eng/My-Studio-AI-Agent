@@ -1,0 +1,51 @@
+1
+00:00:00,090 --> 00:00:03,210
+Bạn có gửi video này mà chưa kiểm tra
+không?
+
+2
+00:00:03,420 --> 00:00:06,660
+Tệp thử này nặng hơn 400 MB.
+
+3
+00:00:06,940 --> 00:00:09,710
+Nhưng đoạn phim dài bao lâu?
+
+4
+00:00:09,970 --> 00:00:12,480
+Không thể đoán từ dung lượng tệp.
+
+5
+00:00:12,750 --> 00:00:16,210
+Chat có thể hướng dẫn mình vào đâu để xem.
+
+6
+00:00:16,460 --> 00:00:19,720
+Còn trong My Studio, mình đính kèm video
+luôn.
+
+7
+00:00:20,110 --> 00:00:23,260
+Mình nhờ AI kiểm tra ngay trên điện thoại.
+
+8
+00:00:23,530 --> 00:00:26,410
+Chỉ đọc thông số. Không sửa video.
+
+9
+00:00:26,650 --> 00:00:30,130
+Đây là kết quả. Chỉ 15 giây thôi.
+
+10
+00:00:30,370 --> 00:00:34,320
+Rộng 1.600, cao 2.000 điểm ảnh.
+
+11
+00:00:34,580 --> 00:00:38,160
+Mình kiểm tra cùng tệp trên máy tính. Khớp
+rồi.
+
+12
+00:00:38,450 --> 00:00:42,100
+Tệp được kiểm tra trên Android. Chat vẫn
+cần Internet.

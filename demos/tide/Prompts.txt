@@ -1,0 +1,12 @@
+TIDE 52 / The three prompts sent to My Studio on Android
+
+01 / Build
+Build Tide52.html, a 2D game. Pilot a mini sub, pick up a pearl and dock. Avoid lava. A 4 by 3 grid, 5 moves to win. Cinematic ocean in navy, gold and teal. Random valid map on load. Fit on a phone. HTML buttons to move. Map and game state in HTML. No autoplay. One local file. No web. Link it.
+
+02 / Play
+Play Tide52.html via My Studio Browser. Only the blank tab. Read the map and tap the game buttons one by one to win. Only Tide52.html at 127.0.0.1, limit 5 min. No code change. No mock input. End on the win screen.
+
+03 / Try a new board
+Tap New map once in the same Tide52.html tab. Read the new map and win in 5 moves via My Studio Browser. Wait 2 seconds at each step. No code change. No mock input.
+
+Only use your own test file. The browser test used an empty tab and a temporary loopback address on the phone. A local server is not necessary to play the downloaded HTML file by hand. Your map may differ from the recording.

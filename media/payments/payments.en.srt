@@ -1,0 +1,53 @@
+1
+00:00:00,100 --> 00:00:02,750
+Remember that quote I made on my phone?
+
+2
+00:00:03,000 --> 00:00:06,350
+Let's say the client pays me twice.
+
+3
+00:00:06,650 --> 00:00:09,620
+What's still due? A text chat can tell me.
+
+4
+00:00:09,830 --> 00:00:12,120
+But a week from now,
+
+5
+00:00:12,300 --> 00:00:15,360
+will I remember which payments I counted?
+
+6
+00:00:15,580 --> 00:00:19,640
+So I asked My Studio to turn that quote
+into a spreadsheet.
+
+7
+00:00:20,140 --> 00:00:23,440
+I gave it the advance and one more
+payment.
+
+8
+00:00:23,720 --> 00:00:27,150
+Then I opened the file on my phone. See
+the orange cells?
+
+9
+00:00:27,460 --> 00:00:31,530
+That's where I can change the numbers.
+Here's what came in.
+
+10
+00:00:31,780 --> 00:00:35,210
+Twenty-four hundred rupees, then three
+thousand.
+
+11
+00:00:35,580 --> 00:00:38,280
+That leaves forty-two hundred still due.
+
+12
+00:00:38,570 --> 00:00:42,510
+Now I can check the payments before I
+chase the client.

@@ -1,0 +1,52 @@
+1
+00:00:00,100 --> 00:00:02,720
+How early would you get up for this view?
+
+2
+00:00:03,080 --> 00:00:06,430
+I'm making a poster for a photo walk in
+Jaipur.
+
+3
+00:00:06,610 --> 00:00:10,430
+A text reply could suggest a pink palace
+at sunrise.
+
+4
+00:00:10,720 --> 00:00:13,300
+Lovely idea. Who's going to draw it?
+
+5
+00:00:13,530 --> 00:00:16,280
+I opened My Studio on my phone,
+
+6
+00:00:16,500 --> 00:00:19,740
+and asked the AI to draw it with code.
+
+7
+00:00:20,130 --> 00:00:23,160
+I told it what had to be on the poster.
+
+8
+00:00:23,430 --> 00:00:26,520
+Jaipur. Photo walk. Saturday at six.
+
+9
+00:00:26,830 --> 00:00:30,130
+It used Python, right here on Android.
+
+10
+00:00:30,400 --> 00:00:33,530
+I tapped the image, and look at those
+arches.
+
+11
+00:00:33,820 --> 00:00:37,540
+Even the little birds are in there. But
+here's my favorite part.
+
+12
+00:00:37,800 --> 00:00:41,940
+The meeting time is on the poster. I
+didn't have to add it.

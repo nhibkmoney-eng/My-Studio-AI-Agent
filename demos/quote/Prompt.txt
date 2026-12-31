@@ -1,0 +1,1 @@
+A client wants a 15% cut on my Rs 60000 video quote. I pay Rs 36000 to make it. Goal: 30% profit on the final price. Build Quote51.html, a phone calculator. Let me tap 0%, 10% and 15% to check price, profit and %. Start at 0%. Teal and cream. No emoji. Check the math and link the file.

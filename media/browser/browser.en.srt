@@ -1,0 +1,55 @@
+1
+00:00:00,210 --> 00:00:02,990
+Which button would you press here?
+
+2
+00:00:03,360 --> 00:00:06,280
+The crystal's on the left. Pretty easy,
+right?
+
+3
+00:00:06,570 --> 00:00:10,260
+A text-only chatbot could tell me which
+button to hit.
+
+4
+00:00:10,560 --> 00:00:13,760
+I wanted to see if it could actually play.
+
+5
+00:00:14,060 --> 00:00:16,510
+So I opened My Studio on Android.
+
+6
+00:00:16,760 --> 00:00:19,600
+I asked its AI agent to try my game.
+
+7
+00:00:20,180 --> 00:00:23,630
+Three rounds, and I left the buttons
+alone.
+
+8
+00:00:23,940 --> 00:00:26,260
+Watch that little purple pointer.
+
+9
+00:00:26,620 --> 00:00:28,820
+It goes left.
+
+10
+00:00:29,660 --> 00:00:32,130
+Now the crystal's in the middle.
+
+11
+00:00:32,980 --> 00:00:35,210
+And it's back on the left.
+
+12
+00:00:36,380 --> 00:00:38,820
+Three out of three.
+
+13
+00:00:39,100 --> 00:00:43,630
+It didn't just suggest a move. It played
+the whole game on my phone.

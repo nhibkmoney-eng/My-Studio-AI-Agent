@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quote desk · My Studio community lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:clamp(12px,4vw,52px);background:#ecf1f6;color:#142939;font:16px/1.5 system-ui,sans-serif}
+main{max-width:720px;margin:auto;background:white;padding:clamp(14px,5vw,44px);border-radius:24px;box-shadow:0 25px 64px #16395714}
+small{font-size:12px;font-weight:700;letter-spacing:.1em;color:#586578}
+h1{line-height:1.1;letter-spacing:-.05em;font-size:clamp(30px,5vw,48px);margin:.45em 0}
+p{color:#475d70}fieldset{border:0;margin:0;padding:12px 0;min-width:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{min-width:0;display:grid;gap:5px;font-weight:600;font-size:14px}
+input,button{font:inherit;min-width:0;padding:12px;border:1px solid #b9cad9;border-radius:12px;color:inherit;background:white}
+input{width:100%;font-size:16px}input:invalid{border:2px solid #be2841}
+section{padding:20px;color:white;background:#10283a;border-radius:14px;font-variant-numeric:tabular-nums}
+section div{display:flex;justify-content:space-between;gap:9px;padding:8px 0;flex-wrap:wrap}
+section div:last-child{border-top:1px solid #456071;color:#76f1ca;font-size:1.25rem}
+footer{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}button{cursor:pointer}button:last-child{color:#fff;background:#5145ca}button:disabled{opacity:.45}
+@media print{body{padding:0;background:white}main{box-shadow:none}section,section div:last-child{color:black;background:white}footer,button{display:none}input{border:0}}
+</style>
+<main><small>MY STUDIO &nbsp; / &nbsp; FREELANCE LAB</small>
+<h1>Social media quote</h1><p>Sample job · Bengaluru · INR · before tax</p>
+<form><fieldset>
+<label>Reels<input id="reels" required type="number" value="4" min="0" max="999"></label>
+<label>Rate per reel<input id="rate" required type="number" value="1800" min="0" max="999999"></label>
+<label>Thumbnails<input id="thumbs" required type="number" value="6" min="0" max="999"></label>
+<label>Rate per thumbnail<input id="price" required type="number" value="400" min="0" max="999999"></label>
+<label>Advance (%)<input id="percent" type="number" value="25" required min="0" max="100"></label>
+<label>Extra paid (₹)<input id="extra" type="number" value="3000" required min="0" max="999999999"></label>
+</fieldset>
+<p>Assumes the advance has been received. Enter whole numbers. Nothing is sent or saved.</p>
+<section aria-live="polite"></section>
+<footer><button type="reset">Restore example</button><button type="button" id="print">Print / Save PDF</button></footer>
+</form></main>
+<script>
+const form = document.querySelector('form'), out = document.querySelector('section');
+const pdf = document.querySelector('#print');
+const rupee = n => new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',minimumFractionDigits:0,maximumFractionDigits:2}).format(n/100);
+function update(){
+  pdf.disabled=!form.checkValidity();
+  if(pdf.disabled){out.textContent='Check the highlighted values before printing.';return}
+  const [reels,rate,thumbs,price,percent,extra]=[...form.querySelectorAll('input')].map(x=>x.valueAsNumber);
+  const total=reels*rate+thumbs*price, due=total*(100-percent)-extra*100;
+  const items=[['Quote',total*100],['Advance received',total*percent],['Extra paid',extra*100],[due<0?'Credit':'Balance due',Math.abs(due)]];
+  out.replaceChildren();
+  for(const [name,value] of items){
+    const item=document.createElement('div'), amt=document.createElement('strong');
+    amt.textContent=rupee(value);item.append(name,amt);out.append(item);
+  }
+}
+form.oninput=update;form.onreset=()=>setTimeout(update,0);form.onsubmit=e=>e.preventDefault();pdf.onclick=()=>{if(form.reportValidity())window.print()};update();
+</script></html>

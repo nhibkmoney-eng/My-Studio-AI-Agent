@@ -1,0 +1,55 @@
+1
+00:00:00,090 --> 00:00:03,210
+Would you send this video without checking
+it?
+
+2
+00:00:03,420 --> 00:00:06,660
+This test file is over four hundred
+megabytes.
+
+3
+00:00:06,940 --> 00:00:09,710
+But how long is the actual clip?
+
+4
+00:00:09,970 --> 00:00:12,480
+You can't tell from the file size.
+
+5
+00:00:12,750 --> 00:00:16,210
+A text chat could tell me where to look.
+
+6
+00:00:16,460 --> 00:00:19,720
+In My Studio, I attached the video
+instead.
+
+7
+00:00:20,110 --> 00:00:23,260
+I asked the AI to check it on my phone.
+
+8
+00:00:23,530 --> 00:00:26,410
+Just read the details. Don't change the
+video.
+
+9
+00:00:26,650 --> 00:00:30,130
+Here's the reply. Fifteen seconds. That's
+it.
+
+10
+00:00:30,370 --> 00:00:34,320
+Sixteen hundred pixels wide, two thousand
+high.
+
+11
+00:00:34,580 --> 00:00:38,160
+I checked the same file on my computer. It
+matched.
+
+12
+00:00:38,450 --> 00:00:42,100
+The file check ran on Android. The chat
+still uses the internet.

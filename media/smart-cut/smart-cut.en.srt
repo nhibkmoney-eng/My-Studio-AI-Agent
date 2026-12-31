@@ -1,0 +1,49 @@
+1
+00:00:00,140 --> 00:00:03,280
+Ever forgotten your next line halfway
+through a video?
+
+2
+00:00:03,470 --> 00:00:06,260
+In a short clip, even four seconds feels
+long.
+
+3
+00:00:06,540 --> 00:00:09,700
+A chatbot could tell me where to cut.
+
+4
+00:00:09,880 --> 00:00:12,250
+I wanted the actual edit.
+
+5
+00:00:12,400 --> 00:00:16,550
+So I tried AI Video Editor Pro inside My
+Studio.
+
+6
+00:00:16,720 --> 00:00:19,340
+I gave it a twelve-second test clip.
+
+7
+00:00:19,490 --> 00:00:22,690
+Smart Cut found the pause between two
+lines.
+
+8
+00:00:22,890 --> 00:00:26,540
+I liked that it left a little breathing
+room on both sides.
+
+9
+00:00:26,710 --> 00:00:29,020
+I checked the cut and approved it.
+
+10
+00:00:29,240 --> 00:00:32,010
+The file came out under nine seconds.
+
+11
+00:00:32,190 --> 00:00:35,610
+Both lines intact. No laptop, no second
+take.

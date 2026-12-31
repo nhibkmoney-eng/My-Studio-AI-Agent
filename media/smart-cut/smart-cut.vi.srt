@@ -1,0 +1,47 @@
+1
+00:00:00,140 --> 00:00:03,280
+Bạn từng quên lời khi đang quay video
+chưa?
+
+2
+00:00:03,470 --> 00:00:06,260
+Trong video ngắn, bốn giây cũng thấy dài.
+
+3
+00:00:06,540 --> 00:00:09,700
+Chatbot có thể chỉ tôi nên cắt ở đâu.
+
+4
+00:00:09,880 --> 00:00:12,250
+Tôi muốn nhận luôn video đã cắt.
+
+5
+00:00:12,400 --> 00:00:16,550
+Tôi thử AI Video Editor Pro trong My
+Studio.
+
+6
+00:00:16,720 --> 00:00:19,340
+Tôi đưa vào một đoạn thử dài 12 giây.
+
+7
+00:00:19,490 --> 00:00:22,690
+Smart Cut tìm ra khoảng lặng giữa hai câu.
+
+8
+00:00:22,890 --> 00:00:26,540
+Tôi thích cách app chừa một nhịp thở ở cả
+hai đầu.
+
+9
+00:00:26,710 --> 00:00:29,020
+Tôi kiểm tra rồi duyệt đoạn cắt.
+
+10
+00:00:29,240 --> 00:00:32,010
+Video xuất ra còn chưa đến 9 giây.
+
+11
+00:00:32,190 --> 00:00:35,610
+Vẫn đủ hai câu. Không cần laptop, không
+phải quay lại.

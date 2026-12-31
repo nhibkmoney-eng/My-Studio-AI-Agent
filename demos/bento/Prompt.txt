@@ -1,0 +1,5 @@
+Bento 53 | Prompt sent to My Studio on Android
+
+Build Bento 53, a native Android app in Java. Lunch menu, rice Rs 120 and tea Rs 30. Tap to add. Show count and total. Add Undo. Save locally. Navy and cream. Food icons. ID app.demo.bento53. Build and link Bento53.apk locally. New debug key only. No permissions. No web. No installs. Link a ZIP with Java and manifest. No keys in ZIP.
+
+For a fresh test, use a unique package name and a new project folder. This prompt stops at the build. Review the code and verify the APK independently before installing it on a test device. This demo used ADB on a PC for installation, not for compilation.
