@@ -14,6 +14,22 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v733 · AI Agent dựng video 2D bằng GPU và lồng tiếng
+
+**Muốn xem thử một cảnh trước khi dựng cả video?** Bạn có thể giao việc cho My Studio như sau:
+
+> Dựng một cảnh 2D dài 6 giây dưới mưa. Đưa máy quay lại gần nhưng vẫn giữ trọn đôi giày của nhân vật trong hình. Xuất video rồi kiểm tra khung hình cuối.
+
+AI có thể kiểm tra GPU và bộ mã hóa của điện thoại, theo dõi quá trình dựng và xem lại một số khung hình. Trên Realme 1, mình đã xuất video H.265 ở **720p, 60 khung hình/giây**. Cả **360 khung hình** đều giải mã được, khung cuối vẫn thấy trọn đôi giày. My Studio mặc định dùng H.264. Bạn có thể yêu cầu H.265 nếu máy hỗ trợ.
+
+**Hai người nói cùng lúc thì sao?** Hãy thử trong AI Dubbing Pro:
+
+> Lồng tiếng Việt cho video này bằng một giọng Android. Giữ âm thanh gốc, thêm phụ đề tiếng Việt và kiểm tra xem câu cuối có hiện đủ lâu để đọc không.
+
+Khi đã cài các mô hình nhận giọng, My Studio có thể tách các câu nói chồng nhau để một giọng đọc lần lượt. Với **video thử nghiệm dài 21 giây**, ứng dụng đã lồng đủ **6 câu**. AI kéo dài thời gian hiển thị phụ đề cuối từ **1,37 lên 1,70 giây** mà không đổi âm thanh. Hai câu được rút gọn, nên bạn nhớ kiểm tra lại nếu cần giữ nguyên từng chữ.
+
+[Dùng thử My Studio trên Android](https://ai.nhibk.app/?lang=vi) · [Có gì mới trong v733?](https://ai.nhibk.app/?lang=vi#versions)
+
 ## v732 · Chuyển bản ghi thành chữ mà không cần tải hết công cụ giọng nói
 
 Bạn chỉ cần chép lời một cuộc họp? Hãy bắt đầu với **Đa ngôn ngữ**. Nếu đang làm phỏng vấn, bạn có thể tải thêm phần tách giọng và phân biệt người nói. Phần tinh chỉnh tiếng Việt cũng có thể tải riêng.

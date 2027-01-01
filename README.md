@@ -14,6 +14,22 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v733 · AI Agent for GPU-accelerated 2D video and dubbing
+
+**Want to see how a shot will look before you edit a whole video?** Try this in My Studio:
+
+> Make a six-second 2D scene in the rain. Move the camera closer, keep the character’s shoes in frame, and check the last frame after exporting.
+
+The agent can check your phone’s GPU and video encoders, track the render and inspect selected frames. On a Realme 1, we exported a **720p, 60 fps** clip in H.265. All **360 frames** decoded, and both shoes stayed visible in the final frame. My Studio uses H.264 by default. You can request H.265 on supported phones.
+
+**What if two people speak at once?** Try this in AI Dubbing Pro:
+
+> Dub this clip in Vietnamese using one Android voice. Keep the original audio, add Vietnamese subtitles and check that the last line stays on screen long enough.
+
+With the speech models installed, My Studio can separate overlapping lines and read them one after the other. On a **21-second test clip**, it dubbed all **6 lines**. The agent extended the last subtitle from **1.37 to 1.70 seconds** without changing the audio. Two lines were shortened, so check the wording if you need a verbatim transcript.
+
+[Try My Studio on Android](https://ai.nhibk.app/?lang=en) · [What’s new in v733](https://ai.nhibk.app/?lang=en#versions)
+
 ## v732 · Transcribe a recording without downloading every speech tool
 
 Have a meeting recording and just need a transcript? Start with **Multilingual speech**. For an interview, you can also add voice separation and speaker distinction. Vietnamese refinement is a separate option.

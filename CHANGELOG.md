@@ -2,6 +2,14 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v733 · 2 January 2027
+
+- **GPU-accelerated 2D video:** AI Agent can check device capabilities, add camera moves and effects such as rain, follow render progress and review selected frames. H.264 is the default. H.265 and frame rates up to 60 fps depend on hardware support.
+- **AI Dubbing Pro:** with the speech models installed, overlapping dialogue can be separated and narrated in sequence by one Android voice. Timing takes nearby pauses into account so a line has room to finish.
+- **Subtitle review:** on a 21-second Vietnamese test clip, the agent extended the final subtitle, exported a separate copy and compared the two versions. The audio stayed identical. Review wording as well as timing: two of the six lines were paraphrased.
+- **Smaller installer:** the two sample videos now download on first use and stay on the phone for replay. The signed installer is about 26 MB smaller than v732.
+- [Update My Studio on Android](https://ai.nhibk.app/?lang=en#versions) without uninstalling the app or clearing your data.
+
 ## v732 · 1 January 2027
 
 - The signed Android installer is now about 351 MB. About 171 MB of compressed speech models are delivered separately.
