@@ -2,6 +2,12 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v730 · 1 January 2027
+
+- Three optional tool packs: local TinyASR transcription, geometric scenes in 2.5D and 3D, and offline single-file HTML to test APK.
+- Two-voice overlap detection preserves source timestamps. Review transcripts before publishing.
+- [Realme 1 examples and test results](README.md#v730--three-tools-to-try-on-your-phone).
+
 ## Demo collection
 
 - Added four Realme 1 recordings with subtitles in English, Vietnamese and Hindi. [Watch and try them](README.md).

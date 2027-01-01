@@ -14,6 +14,24 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v730 · Three tools to try on your phone
+
+In **Settings → AI tool packs**, download only what you need. Here’s what we tried on a Realme 1.
+
+| Ask My Studio | What you get |
+|---|---|
+| “Transcribe this Vietnamese interview and flag overlapping speech.” | [TinyASR](https://github.com/dkaraush/tinyasr) runs locally after setup. Save TXT, timed SRT subtitles and word timestamps in JSON. |
+| “Build a toy rocket from shapes. Show the same scene in two projections.” | Two PNG previews and editable OBJ models with MTL materials. The images below are the actual phone outputs. |
+| “Make a tap counter that works offline and package it for testing.” | A single self-contained HTML file packaged as a test APK with a fresh temporary key. It is **not** installed automatically or signed for store release. |
+
+| 2.5D · Orthographic | 3D · Perspective |
+|:---:|:---:|
+| ![Toy rocket and launchpad](media/v730-rocket-25d.png) | ![Perspective view of the same scene](media/v730-rocket-3d.png) |
+
+**How accurate was it?** Two short Vietnamese test clips included four moments when two voices overlapped. The raw transcripts matched 11 of 12 sentences. Asked to proofread a separate copy, Codex fixed the remaining word. That’s one test, not an accuracy guarantee. Keep the original and check names and timings. Text sent to an AI provider for review leaves your phone.
+
+[See all 10 packs on Android](media/v730-tools.png) · [Release notes](https://ai.nhibk.app/?lang=en#versions)
+
 ## Four real tasks, one Android phone
 
 These are recordings from my Realme 1, edited for time. The prompts and results are here so you can try the same tasks.

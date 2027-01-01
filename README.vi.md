@@ -14,6 +14,24 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v730 · Ba nhóm công cụ mới trên điện thoại
+
+Vào **Cài đặt → Gói công cụ AI**, chọn nhóm cần tải. Đây là kết quả thử thật trên Realme 1.
+
+| Thử yêu cầu | Kết quả |
+|---|---|
+| “Chép lời phỏng vấn tiếng Việt, đánh dấu chỗ hai người nói cùng lúc.” | [TinyASR](https://github.com/dkaraush/tinyasr) chạy trên máy sau khi tải mô hình. Nhận văn bản TXT, phụ đề SRT và thời gian từng từ trong JSON. |
+| “Dựng tên lửa đồ chơi từ hình khối rồi cho mình xem theo hai góc chiếu.” | Hai ảnh PNG bên dưới và mô hình OBJ kèm vật liệu MTL. |
+| “Tạo bộ đếm lượt chạm dùng ngoại tuyến, đóng gói để thử.” | Một tệp HTML độc lập được đóng thành APK thử bằng khóa tạm riêng. Không tự cài, không dùng để phát hành lên cửa hàng. |
+
+| 2.5D · Chiếu song song | 3D · Phối cảnh |
+|:---:|:---:|
+| ![Tên lửa trên bệ phóng](media/v730-rocket-25d.png) | ![Cùng cảnh ở góc nhìn phối cảnh](media/v730-rocket-3d.png) |
+
+**Kết quả nhận giọng:** Hai clip tiếng Việt có bốn đoạn hai người nói chồng. Bản thô khớp 11/12 câu. Khi được yêu cầu rà soát trên bản riêng, Codex sửa đúng từ còn sai. Kết quả này chỉ áp dụng cho hai clip thử. Hãy kiểm tra lại tên và mốc thời gian. Nếu dùng AI trực tuyến để rà soát, văn bản sẽ được gửi đến nhà cung cấp AI.
+
+[10 nhóm công cụ trên Android](media/v730-tools.png) · [Lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions)
+
 ## Bốn việc thật trên một chiếc điện thoại Android
 
 Mình quay trực tiếp trên Realme 1 rồi rút gọn thời gian chờ. Mỗi ví dụ đều có câu lệnh và kết quả để bạn thử lại.
