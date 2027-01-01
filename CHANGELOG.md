@@ -2,6 +2,17 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v731 · 1 January 2027
+
+- Resume a saved project with its file references, task list and checkpoints.
+- Run and monitor terminal jobs, compare changes and restore files from a checkpoint.
+- Six optional packs: Developer Pro, Web Developer, Data Science, Document Pro, Android Builder Pro and Creative Pro. **16 packs** in total.
+- Test local pages in separate browser tabs. Build Kotlin test APKs without installing them automatically.
+- Check saved outputs, repair a helper and rerun the failed check. Visual review is for selected previews.
+- Background processing: on a Realme 1, a six-batch test completed 12,000 rows after pressing Home. The CPU lock was released when work finished. This is not a guarantee against Android stopping a task.
+
+[Get My Studio for Android](https://ai.nhibk.app/?lang=en) · [Release history](https://ai.nhibk.app/?lang=en#versions)
+
 ## v730 · 1 January 2027
 
 - Three optional tool packs: local TinyASR transcription, geometric scenes in 2.5D and 3D, and offline single-file HTML to test APK.

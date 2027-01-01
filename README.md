@@ -14,6 +14,20 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v731 · From a CSV to a checked report
+
+> “Find the total value of these orders. Keep rows with zero units, check the total two ways and give me a spreadsheet and a short Word report.”
+
+With v731, you can return to a saved project, see what changed and let the agent check its output before it finishes. In a phone test, a first pass dropped an item with zero stock. The agent found the missing row, fixed its helper and ran the same check again: **6 of 6 rows, total 261**.
+
+Six new optional packs bring the total to **16**. Pick the ones you need in **Settings → AI tool packs**:
+
+- **Developer Pro & Web Developer:** restore files from a checkpoint, build a TypeScript page and test it in separate tabs.
+- **Data Science & Document Pro:** compare calculations, chart results and export reports.
+- **Android Builder Pro & Creative Pro:** build a test APK from Kotlin without installing it, or render a 3D scene and review the preview.
+
+Supported tasks can continue after you press Home. Android can still suspend background work. [See the v731 release notes](https://ai.nhibk.app/?lang=en#versions).
+
 ## v730 · Three tools to try on your phone
 
 In **Settings → AI tool packs**, download only what you need. Here’s what we tried on a Realme 1.
@@ -30,7 +44,7 @@ In **Settings → AI tool packs**, download only what you need. Here’s what we
 
 **How accurate was it?** Two short Vietnamese test clips included four moments when two voices overlapped. The raw transcripts matched 11 of 12 sentences. Asked to proofread a separate copy, Codex fixed the remaining word. That’s one test, not an accuracy guarantee. Keep the original and check names and timings. Text sent to an AI provider for review leaves your phone.
 
-[See all 10 packs on Android](media/v730-tools.png) · [Release notes](https://ai.nhibk.app/?lang=en#versions)
+[The original 10 packs in v730](media/v730-tools.png) · [Release notes](https://ai.nhibk.app/?lang=en#versions)
 
 ## Four real tasks, one Android phone
 

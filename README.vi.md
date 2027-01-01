@@ -14,6 +14,20 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v731 · Từ bảng đơn hàng đến báo cáo đã đối chiếu
+
+> “Tính tổng giá trị đơn hàng. Giữ cả dòng có số lượng bằng 0, kiểm tra tổng bằng hai cách rồi xuất bảng tính và một báo cáo Word ngắn.”
+
+Mở lại dự án đã lưu để xem tiến độ và cho AI kiểm tra đầu ra trước khi hoàn tất. Trong một bài thử trên điện thoại, công cụ do AI viết ban đầu bỏ sót một mặt hàng hết kho. AI phát hiện thiếu dòng, sửa công cụ rồi chạy lại cùng phép thử: **đủ 6/6 dòng, tổng 261**.
+
+Có thêm sáu nhóm tùy chọn, nâng tổng số lên **16**. Chọn nhóm cần dùng trong **Cài đặt → Gói công cụ AI**:
+
+- **Developer Pro và Web Developer:** khôi phục tệp từ mốc đã lưu, dựng trang TypeScript và thử trên các tab riêng.
+- **Data Science và Document Pro:** đối chiếu phép tính, vẽ biểu đồ và xuất báo cáo.
+- **Android Builder Pro và Creative Pro:** tạo APK thử nghiệm từ Kotlin mà không tự cài, hoặc dựng cảnh 3D và kiểm tra ảnh xem trước.
+
+Tác vụ được hỗ trợ có thể tiếp tục khi bạn về màn hình chính, trong giới hạn chạy nền của Android. [Xem lịch sử v731](https://ai.nhibk.app/?lang=vi#versions).
+
 ## v730 · Ba nhóm công cụ mới trên điện thoại
 
 Vào **Cài đặt → Gói công cụ AI**, chọn nhóm cần tải. Đây là kết quả thử thật trên Realme 1.
@@ -30,7 +44,7 @@ Vào **Cài đặt → Gói công cụ AI**, chọn nhóm cần tải. Đây là
 
 **Kết quả nhận giọng:** Hai clip tiếng Việt có bốn đoạn hai người nói chồng. Bản thô khớp 11/12 câu. Khi được yêu cầu rà soát trên bản riêng, Codex sửa đúng từ còn sai. Kết quả này chỉ áp dụng cho hai clip thử. Hãy kiểm tra lại tên và mốc thời gian. Nếu dùng AI trực tuyến để rà soát, văn bản sẽ được gửi đến nhà cung cấp AI.
 
-[10 nhóm công cụ trên Android](media/v730-tools.png) · [Lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions)
+[10 nhóm công cụ của v730](media/v730-tools.png) · [Lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions)
 
 ## Bốn việc thật trên một chiếc điện thoại Android
 
