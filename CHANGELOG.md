@@ -2,6 +2,13 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v732 · 1 January 2027
+
+- The signed Android installer is now about 351 MB. About 171 MB of compressed speech models are delivered separately.
+- Choose multilingual transcription, voice separation and speaker distinction, or Vietnamese refinement in **Settings → AI tool packs → Offline speech**. The app shows the storage needed before downloading.
+- Pause and resume model downloads on unmetered Wi-Fi. Files are checked before use. Local recognition works offline after setup; online AI still requires a connection.
+- Improved first-run guidance and a smaller offline preview video. [Update in place](https://ai.nhibk.app/?lang=en#versions) without uninstalling My Studio or clearing app data.
+
 ## v731 · 1 January 2027
 
 - Resume a saved project with its file references, task list and checkpoints.

@@ -14,6 +14,14 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v732 · Chuyển bản ghi thành chữ mà không cần tải hết công cụ giọng nói
+
+Bạn chỉ cần chép lời một cuộc họp? Hãy bắt đầu với **Đa ngôn ngữ**. Nếu đang làm phỏng vấn, bạn có thể tải thêm phần tách giọng và phân biệt người nói. Phần tinh chỉnh tiếng Việt cũng có thể tải riêng.
+
+Vào **Cài đặt → Gói công cụ AI → Nhận giọng ngoại tuyến**. Kiểm tra dung lượng rồi xác nhận tải qua Wi-Fi không giới hạn dữ liệu. Bạn có thể tạm dừng rồi tải tiếp. Sau khi xác minh, mô hình có thể chuyển giọng nói thành chữ ngay trên điện thoại khi không có mạng. Các tính năng AI trực tuyến vẫn cần Internet.
+
+**Khoảng 171 MB mô hình giọng nói đã được tách khỏi bộ cài Android.** [Xem lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions).
+
 ## v731 · Từ bảng đơn hàng đến báo cáo đã đối chiếu
 
 > “Tính tổng giá trị đơn hàng. Giữ cả dòng có số lượng bằng 0, kiểm tra tổng bằng hai cách rồi xuất bảng tính và một báo cáo Word ngắn.”

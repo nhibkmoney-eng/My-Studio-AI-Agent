@@ -14,6 +14,14 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v732 · Transcribe a recording without downloading every speech tool
+
+Have a meeting recording and just need a transcript? Start with **Multilingual speech**. For an interview, you can also add voice separation and speaker distinction. Vietnamese refinement is a separate option.
+
+Go to **Settings → AI tool packs → Offline speech**. Check the space required and confirm the download on unmetered Wi-Fi. You can pause and resume. Once verified, the models can transcribe on your phone without a connection. Online AI features still need internet access.
+
+**About 171 MB of speech models are now separate from the Android installer.** [See the release notes](https://ai.nhibk.app/?lang=en#versions).
+
 ## v731 · From a CSV to a checked report
 
 > “Find the total value of these orders. Keep rows with zero units, check the total two ways and give me a spreadsheet and a short Word report.”
