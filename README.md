@@ -14,6 +14,26 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v734 · AI Agent checks its work and picks up where you left off
+
+**A client corrects a payment after you’ve finished the invoice.** Can the agent update the balance without losing a row or changing your original? Download [payments.csv](examples/payments.csv), attach it in My Studio and try this:
+
+> How much does the client still owe? List charges and payments separately. Check that all four entries are accounted for, then save the calculation in a new file. Leave the original alone.
+
+Reopen the same chat and ask:
+
+> The bank transfer was ₹4,000. Change only the Transfer entry in a copy, rerun the checks and show me the old and new balances side by side.
+
+**Check the answer:** ₹9,600 in charges minus ₹5,400 paid leaves **₹4,200**. The corrected transfer brings the balance down to **₹3,200**.
+
+The agent can reuse a checked workflow in the same chat and flag changed inputs before continuing. In a larger phone test, it caught a missing row, repaired the output and checked all **12,000 rows** against the source.
+
+- **Browser:** Check the active tab and wait for the expected changes after a click, even when part of the page updates late.
+- **Images:** Spot a blank tile or repeated frame in a grid and ask for just the affected area to be fixed.
+- **2D video:** With flexible timing and an Android voice, a spoken scene can grow to fit the narration. In a Vietnamese test, the next scene kept its two seconds of silence. When two words sounded similar, the agent used the optional TinyASR tool to check the exported audio and reported both readings.
+
+[Try My Studio on Android](https://ai.nhibk.app/?lang=en) · [What’s new in v734](https://ai.nhibk.app/?lang=en#versions)
+
 ## v733 · AI Agent for GPU-accelerated 2D video and dubbing
 
 **Want to see how a shot will look before you edit a whole video?** Try this in My Studio:

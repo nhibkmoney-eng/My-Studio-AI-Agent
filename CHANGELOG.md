@@ -2,6 +2,16 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v734 · 2 January 2027
+
+- **AI Agent project memory:** Return to a saved chat, check whether inputs changed and continue from a checkpoint. Reuse a verified workflow with new files in that chat.
+- **Data checks and repair:** Define the expected row count, columns and calculations. The agent can flag a mismatch, fix the output and check it again without overwriting the source.
+- **Local file checks:** Inspect images, audio, 3D models, text, CSV files and subtitles. For image grids, compare blank or repeated tiles and verify which areas changed after an edit.
+- **Browser:** Confirm the intended tab and wait for multiple page changes after a click. In a two-tab test, the agent clicked once, waited for the delayed result and caught a check aimed at the wrong tab.
+- **2D narration:** Estimate Vietnamese speech duration before rendering. Fixed timing flags lines that do not fit. Flexible timing with Android voices can extend the speaking scene based on the actual audio without shortening the next scene.
+- **Speech review:** Keep the first transcript separate from the original script. With TinyASR installed and permission to run it, the agent can cross-check uncertain Vietnamese words in a short local export. Review conflicting readings before publishing captions.
+- [Update My Studio on Android](https://ai.nhibk.app/?lang=en#versions) without uninstalling the app or clearing your data.
+
 ## v733 · 2 January 2027
 
 - **GPU-accelerated 2D video:** AI Agent can check device capabilities, add camera moves and effects such as rain, follow render progress and review selected frames. H.264 is the default. H.265 and frame rates up to 60 fps depend on hardware support.

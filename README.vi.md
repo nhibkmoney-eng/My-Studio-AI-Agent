@@ -14,6 +14,26 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v734 · AI Agent tự kiểm tra kết quả và tiếp tục việc đang làm dở
+
+**Bạn vừa tính xong công nợ thì khách báo nhầm số tiền đã chuyển.** AI có thể tính lại mà không bỏ sót giao dịch hay sửa tệp gốc không? Tải [payments.csv](examples/payments.csv), đính kèm vào My Studio rồi thử:
+
+> Khách còn nợ mình bao nhiêu? Tách riêng các khoản phải thu và các khoản đã thanh toán. Kiểm tra đủ bốn dòng rồi lưu phép tính vào tệp mới. Giữ nguyên bản gốc.
+
+Mở lại cuộc trò chuyện đó và nhắn tiếp:
+
+> Khách thực ra đã chuyển ₹4.000. Chỉ sửa dòng Transfer trên một bản sao, kiểm tra lại như lần trước và đặt hai số dư cũ, mới cạnh nhau để mình so sánh.
+
+**Kết quả để bạn đối chiếu:** Tổng phải thu ₹9.600, khách đã trả ₹5.400, còn nợ **₹4.200**. Sau khi sửa khoản chuyển tiền, khách còn nợ **₹3.200**.
+
+AI có thể dùng lại quy trình đã kiểm tra trong cùng cuộc trò chuyện và báo khi tệp đầu vào thay đổi. Trong một lần thử với bảng lớn trên điện thoại, AI phát hiện thiếu một dòng, sửa tệp kết quả rồi đối chiếu đủ **12.000 dòng** với bản gốc.
+
+- **Trình duyệt:** AI kiểm tra đúng tab và chờ đủ dấu hiệu xác nhận sau khi bấm, kể cả khi một phần trang cập nhật chậm.
+- **Hình ảnh:** AI có thể tìm ô trống hoặc khung hình lặp trong lưới ảnh. Bạn có thể yêu cầu chỉ sửa vùng bị lỗi.
+- **Video 2D:** Khi bật căn thời lượng linh hoạt và dùng giọng Android, cảnh có lời có thể tự kéo dài để đọc hết câu. Trong bài thử tiếng Việt, cảnh sau vẫn giữ đúng hai giây im lặng. Khi nghe nhầm “dựng” thành “dẫn”, AI tự dùng công cụ TinyASR đã cài để nghe lại tệp xuất và báo cả hai cách nhận dạng.
+
+[Dùng thử My Studio trên Android](https://ai.nhibk.app/?lang=vi) · [Có gì mới trong v734?](https://ai.nhibk.app/?lang=vi#versions)
+
 ## v733 · AI Agent dựng video 2D bằng GPU và lồng tiếng
 
 **Muốn xem thử một cảnh trước khi dựng cả video?** Bạn có thể giao việc cho My Studio như sau:
