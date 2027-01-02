@@ -14,6 +14,24 @@ I’ve built an AI Agent for Android that can perform many of the same tasks as 
 
 You no longer have to spend hours sitting in front of your computer. With just the phone in your pocket, you can take your AI anywhere, give it a task, and let it handle the work for you.
 
+## v735 · Give your AI Agent a correction without starting over
+
+You’ve attached a quote and asked Codex for a delivery checklist. While it works, a client asks for a shorter version.
+
+> Turn this quote into a delivery checklist. Keep the dates and prices unchanged.
+
+> Actually, make it a three-row table. End with the delivery date.
+
+In **My Studio AI** on Android you can send follow-ups while the task runs. If a message needs to wait, check the queue or remove it without closing the keyboard. The queue holds up to 20 messages.
+
+**Need the same file in a web form?** Ask the agent to select the chat attachment. Check the site, file path and size before approving. A site can read a file as soon as you select it, even before you press Submit.
+
+In a phone test, Codex took three updates in the same turn and returned a table with the requested heading and final line. In a separate test, the browser selected the approved file on a local form. We submitted it separately and checked the bytes against the original.
+
+Chat uses online AI providers only. DeepSeek API is still available. Downloaded speech models still run on your phone for transcripts and captions.
+
+[Get the Android update](https://ai.nhibk.app/?lang=en) · [Release notes](https://ai.nhibk.app/?lang=en#versions)
+
 ## v734 · AI Agent checks its work and picks up where you left off
 
 **A client corrects a payment after you’ve finished the invoice.** Can the agent update the balance without losing a row or changing your original? Download [payments.csv](examples/payments.csv), attach it in My Studio and try this:

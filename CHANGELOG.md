@@ -2,6 +2,15 @@
 
 [Official release history](https://ai.nhibk.app/?lang=en#versions)
 
+## v735 · 2 January 2027
+
+- **My Studio AI** is the new app name on Android. Install the update over My Studio, without clearing app data.
+- **AI Agent chat:** Send new instructions to a running Codex task. Review up to 20 waiting messages and remove a queued message while the keyboard is open.
+- **Browser:** Use a chat attachment in a file input. Review the destination and file details before approving. A website may read selected files immediately. Submission is a separate action in the demo.
+- **Providers:** Chat is online only. DeepSeek API remains available. A chat with an unavailable provider requires an explicit provider choice and confirmation before continuing. Downloaded speech recognition models are unaffected.
+
+[Android release notes](https://ai.nhibk.app/?lang=en#versions)
+
 ## v734 · 2 January 2027
 
 - **AI Agent project memory:** Return to a saved chat, check whether inputs changed and continue from a checkpoint. Reuse a verified workflow with new files in that chat.

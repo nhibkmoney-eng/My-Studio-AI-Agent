@@ -14,6 +14,24 @@ Mình đã xây dựng một AI Agent cho Android có thể làm nhiều công v
 
 Bạn không còn phải ngồi hàng giờ trước máy tính. Chỉ với chiếc điện thoại trong túi, bạn có thể mang AI theo mình đến bất cứ đâu, giao việc cho nó và để nó thực hiện giúp bạn.
 
+## v735 · Đổi yêu cầu cho AI Agent mà không cần làm lại từ đầu
+
+Bạn đã đính kèm báo giá và nhờ Codex lập danh sách giao hàng. Trong lúc AI làm, khách muốn bản ngắn hơn.
+
+> Lập danh sách kiểm tra giao hàng từ báo giá này. Giữ nguyên ngày và đơn giá.
+
+> Rút gọn thành bảng ba dòng nhé. Ghi ngày giao hàng ở cuối.
+
+Trên Android, **My Studio AI** cho phép bạn gửi thêm chỉ dẫn khi AI đang làm. Nếu tin phải chờ, bạn có thể xem hàng đợi tối đa 20 tin và bỏ tin không cần thiết ngay cả khi bàn phím đang mở.
+
+**Cần dùng tệp đó trên một biểu mẫu web?** Nhờ AI chọn tệp đã đính kèm. Kiểm tra địa chỉ trang, đường dẫn và dung lượng trước khi duyệt. Trang web có thể đọc tệp ngay khi bạn cho phép chọn, kể cả khi chưa bấm gửi.
+
+Trong bài thử trên điện thoại, Codex nhận ba chỉ dẫn trong cùng một lượt, trả về đúng bảng, tiêu đề và dòng kết. Ở bài thử riêng trên biểu mẫu cục bộ, Browser chọn đúng tệp đã duyệt. Chúng tôi bấm gửi riêng và đối chiếu từng byte với tệp gốc.
+
+Chat chỉ dùng AI trực tuyến, vẫn hỗ trợ DeepSeek API. Các mô hình nhận giọng đã tải vẫn chạy trên điện thoại để chép lời và làm phụ đề.
+
+[Tải bản cập nhật Android](https://ai.nhibk.app/?lang=vi) · [Lịch sử phiên bản](https://ai.nhibk.app/?lang=vi#versions)
+
 ## v734 · AI Agent tự kiểm tra kết quả và tiếp tục việc đang làm dở
 
 **Bạn vừa tính xong công nợ thì khách báo nhầm số tiền đã chuyển.** AI có thể tính lại mà không bỏ sót giao dịch hay sửa tệp gốc không? Tải [payments.csv](examples/payments.csv), đính kèm vào My Studio rồi thử:
